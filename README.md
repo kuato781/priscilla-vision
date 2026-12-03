@@ -12,7 +12,7 @@ The original arrangement held the monitor over the mirror with **two rubber band
 
 ## Before → After
 
-| Before: two rubber bands | After: Priscilla Vision V2 |
+| Before: two rubber bands | After: Priscilla Vision V5 |
 |:--:|:--:|
 | ![Voyager monitor retained by two rubber bands](documentation/product-images/ghetto_mount.jpg) | ![Voyager monitor mounted below mirror with custom adapter](documentation/product-images/priscilla_vision_1.jpg) |
 
@@ -21,17 +21,17 @@ The original arrangement held the monitor over the mirror with **two rubber band
 - [Installation instructions](documentation/assembly-instructions/assembly-instructions.md)
 - [Hardware and purchase list](buy-list/Priscilla-Vision-Buy-List.md)
 - [Bambu Studio print notes](bambu-studio-3mf/print-notes.md)
-- [V2 OpenSCAD source and STL](stl-scad/)
-- [Bambu Studio V2 project](bambu-studio-3mf/Priscilla_Vision_V2.3mf)
+- [V5 OpenSCAD source and STL](stl-scad/)
+- [Bambu Studio files](bambu-studio-3mf/) (use the STL/SCAD dimensions below when selecting a print project)
 - [Photo contact sheet](documentation/images/CONTACT-SHEET.md) · [Original product photos](documentation/product-images/)
 - [Safety disclaimer](DISCLAIMER.md)
 
 ## The Adapter
 
-| Parameter | V2 |
+| Parameter | V5 |
 |---|---:|
-| Commercial-arm ball diameter | **15.75 mm** |
-| Voyager-monitor ball diameter | **20.75 mm** |
+| Commercial-arm ball diameter | **13.5 mm** |
+| Voyager-monitor ball diameter | **19.5 mm** |
 | Long span, nominal ball-center to elbow | **85 mm** |
 | Short span, nominal ball-center to elbow | **30 mm** |
 | Elbow included angle | **90°** |
@@ -40,16 +40,18 @@ The original arrangement held the monitor over the mirror with **two rubber band
 | Long / short neck diameter | **8 / 9 mm** |
 | Elbow reinforcement diameter | **13 mm** |
 
-The ball diameters were tuned by physical fitting: initial 16 mm and 21 mm caliper measurements were each reduced **0.25 mm in diameter** for the V2 print. The 85 mm long span was a second fit iteration to achieve the intended clearance. The supplied SCAD is parametric; edit its values for a different socket or installation. These dimensions are **fit-specific, not universal automotive ball standards**.
+The ball diameters were tuned across several fit iterations after the original 16 mm and 21 mm caliper measurements. **V5 specifies 13.5 mm for the commercial mirror arm and 19.5 mm for the Voyager monitor.** The 85 mm long span was established during initial geometry refinement. The supplied SCAD is parametric; edit its values for a different socket or installation. These dimensions are **fit-specific, not universal automotive ball standards**.
 
-![Printed V2 adapter and installed monitor from the side](documentation/product-images/priscilla_vision_2.jpg)
+![Black 3D-printed adapter](documentation/product-images/adaptor.jpg)
+
+![Installed monitor from the side](documentation/product-images/priscilla_vision_2.jpg)
 
 ## Parts
 
 The printed part is a **single solid** with no heat-set inserts or additional adapter screws.
 
 - [16-connector rearview mirror mounting kit (Amazon, ASIN B0DQW4Q5QD)](https://www.amazon.com/dp/B0DQW4Q5QD) — **$9.99** at the time of purchase; price may change
-- **Priscilla Vision V2** printed double-ball adapter — PETG prototype shown
+- **Priscilla Vision V5** printed double-ball adapter — **PETG**
 - Existing Voyager WiSight monitor, its socket/mount, and original threaded locking collar
 
 See the [buy list](buy-list/Priscilla-Vision-Buy-List.md) for details. Compatibility with other mounts and ball sockets has not been verified.
@@ -67,11 +69,11 @@ For normal driving between towing trips, the intended arrangement is to leave **
 
 **Measure → model → print → fit → revise → test.**
 
-V1 established the elbow/offset geometry. V2 reduced each ball diameter by 0.25 mm and lengthened the long span by 25 mm. **V2 PETG fit and adjustment are confirmed on the actual vehicle**; the monitor was used on a short trip while towing the trailer to storage, with **minor road vibration observed**. This is an initial field test, not a durability or crash-safety certification.
+V1 established the elbow/offset geometry. V2 reduced each ball diameter by 0.25 mm and lengthened the long span by 25 mm. An earlier PETG version held position on an initial trip while towing the trailer to storage, with **minor road vibration observed**. Subsequent versions refined ball fit; **V5 is the current model**, not a certified or load-rated device.
 
-The print was oriented **flat in the plane of the bent arm** to favor continuous filament paths across the elbow. The finished white PETG print shows obvious layer lines. Surface finish was not a project requirement. See [print notes](bambu-studio-3mf/print-notes.md).
+The design is printed in **PETG**. Orientation was selected with strength through the elbow and arm in mind; visible layer lines are acceptable. The current product photos feature the **black adapter**. See [print notes](bambu-studio-3mf/print-notes.md).
 
-**Material strategy:** prototype in PETG on home printers in an unventilated office; an eventual heat-resistant **ASA** version may be outsourced. Do not assume PETG will survive prolonged Arizona summer vehicle temperatures or repeated sustained loading. An ASA print may require separate fit tuning.
+**Material:** PETG. Avoid prolonged high-temperature exposure and sustained stress in a parked vehicle; check for creep, sagging, and loss of joint grip, especially in Arizona summers.
 
 ## Photos and Contact Sheet
 
@@ -87,11 +89,11 @@ This project was designed and documented with AI assistance, translating caliper
 
 | Location | Contents |
 |---|---|
-| `stl-scad/` | Printable V2 STL and editable parametric OpenSCAD |
-| `bambu-studio-3mf/` | V2 Bambu Studio project and print notes |
+| `stl-scad/` | Printable V5 STL and editable parametric OpenSCAD |
+| `bambu-studio-3mf/` | Bambu Studio project files and PETG print notes |
 | `buy-list/` | Required commercial mounting kit and reused hardware |
 | `documentation/assembly-instructions/` | Installation instructions and checks |
-| `documentation/product-images/` | Actual before, after and side-view photos |
+| `documentation/product-images/` | Actual before, adapter, installed and side-view photos |
 | `documentation/images/` | Contact-sheet index and generated contact sheet |
 
 ## Safety and Compatibility

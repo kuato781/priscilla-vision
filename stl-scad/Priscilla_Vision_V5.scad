@@ -1,17 +1,17 @@
 /*
-Priscilla Vision — double-ball adapter, V2 (PETG FIT PROTOTYPE)
-Dimensions in millimeters. Based on the user's measured 15.75 mm kit ball,
-20.75 mm Voyager ball, 85/30 mm nominal spans, and approximately 90° elbow.
+Priscilla Vision — double-ball adapter, V5 (BALL FIT TUNING)
+Dimensions in millimeters. V5 uses a 13.5 mm kit-side ball and a 19.5 mm Voyager-side ball; 85/30 mm nominal spans, approximately 90° elbow.
 
+TEST FIT ONLY. Check retention and clamp tightening at both ball joints.
 NOT LOAD-RATED. Do not use on-road until tested/verified; final ASA to be
 professionally printed. All arm lengths below refer to ball CENTER to elbow
 CENTER, not straight neck lengths; edit as needed after mockup.
 */
 $fn = 36;
 
-// MEASURED BALL DIAMETERS
-kit_ball_d = 15.75;
-voyager_ball_d = 20.75;
+// V5 BALL DIAMETERS — USER-REQUESTED FIT TUNING
+kit_ball_d = 13.5;
+voyager_ball_d = 19.5;
 
 // V1 INTERPRETATION OF SKETCH; easily adjustable
 long_span = 85;             // elbow center to kit ball center, via final bent neck

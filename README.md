@@ -59,8 +59,8 @@ See the [buy list](buy-list/Priscilla-Vision-Buy-List.md) for details. Compatibi
 ## Installation Summary
 
 1. Attach the commercial mirror clamp to the **rearview mirror neck/stub**, without interfering with mirror adjustment, vehicle sensors, or the driver's field of view.
-2. Attach the **smaller 15.75 mm ball** of the printed adapter to the commercial arm's ball clamp/socket. Secure its adjustment knob.
-3. **Slide the Voyager locking collar/nut over the larger ball's neck before connecting the monitor.** Seat the **20.75 mm ball** in the existing Voyager monitor socket and tighten the collar.
+2. Attach the **smaller 13.5 mm ball** of the printed adapter to the commercial arm's ball clamp/socket. Secure its adjustment knob.
+3. **Slide the Voyager locking collar/nut over the larger ball's neck before connecting the monitor.** Seat the **19.5 mm ball** in the existing Voyager monitor socket and tighten the collar.
 4. Adjust the viewing angle, tighten both joints, and check clearance and retention.
 
 For normal driving between towing trips, the intended arrangement is to leave **only the commercial mirror-neck clamp** in place and stow the removable arm, adapter, and monitor together.
